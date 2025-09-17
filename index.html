@@ -2,10 +2,28 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>Survey Form</title>
+        <title>Customer Satisfaction Survey</title>
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
-        <h1 id="title"></h1>
+        <h1 id="title">Customer Satisfaction Survey</h1>
+        <p id="description">We value your satisfaction with our services and goods. Your opinion is very important to us. Please let us know how your experience was and how we can improve.</p>
+        <form id="survey-form">
+            <label for="name">Name (required):</label>
+            <input type="text" id="name" name="name" placeholder="Ex. John Doe" required>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="example@email.com">
+            <br>
+            <label for="number">Please enter your age:</label>
+            <input type="number" id="number" name="age" min="5" max="120" placeholder="Age">
+            <br>
+            <label for="dropdown">How likely are you to recommend our services and products?:</label> 
+            <select id="dropdown" name="recommend">
+                <option value="" disabled selected>Select an option</option>
+                <option value="definitely">Definitely</option>
+                <option value="definitely-not">Definitely Not</option>
+            </select>
+        </form>
     </body>
 </html>
