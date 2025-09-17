@@ -9,27 +9,59 @@
         <h1 id="title">Customer Satisfaction Survey</h1>
         <p id="description">We value your satisfaction with our services and goods. Your opinion is very important to us. Please let us know how your experience was and how we can improve.</p>
         <form id="survey-form">
-            <label for="name">Name (required):</label>
-            <input type="text" id="name" name="name" placeholder="Ex. John Doe" required>
-            <br>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" placeholder="example@email.com">
-            <br>
-            <label for="number">Please enter your age:</label>
-            <input type="number" id="number" name="age" min="5" max="120" placeholder="Age">
-            <br>
-            <label for="dropdown">How likely are you to recommend?:</label> 
-            <select id="dropdown" name="recommend">
-                <option value="" disabled selected>Select an option</option>
-                <option value="definitely">Definitely</option>
-                <option value="definitely-not">Definitely Not</option>
-            </select>
-            <br>
-            <p>Was this your first visit with us?</p>
-            <label for="yes">Yes</label>
-            <input type="radio" id="yes" name="first-visit" value="yes">
-            <label for="no">No</label>
-            <input type="radio" id="no" name="first-visit" value="no">
+            <div class="preference">
+                <label for="name">Name (required):</label>
+                <input type="text" id="name" name="name" placeholder="Ex. John Doe" required>
+            </div>
+            
+            <div class="preference">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="example@email.com">
+            </div>
+            <div class="preference">
+                <label for="number">Please enter your age:</label>
+                <input type="number" id="number" name="age" min="5" max="120" placeholder="Age">
+            </div>
+            <div class="preference">
+                <label for="dropdown">How likely are you to recommend?:</label> 
+                <select id="dropdown" name="recommend">
+                    <option value="" disabled selected>Select an option</option>
+                    <option value="definitely">Definitely</option>
+                    <option value="definitely-not">Definitely Not</option>
+                </select>
+            </div>
+            <div class="preference">
+                <p>Was this your first visit with us?</p>
+                <div>
+                    <label for="yes">Yes</label>
+                    <input type="radio" id="yes" name="first-visit" value="yes">
+                    <label for="no">No</label>
+                    <input type="radio" id="no" name="first-visit" value="no">
+                </div>
+            </div>
+            <div class="preference">
+                <p>What did you like about our services?</p>
+                <input type="checkbox" id="friendly" name="plusses" value="friendly">
+                <label for="friendly">Friendly Staff</label>
+                <br>
+                <input type="checkbox" id="service" name="plusses" value="service">
+                <label for="service">Excellent Service</label>
+                <br>
+                <input type="checkbox" id="price" name="plusses" value="price">
+                <label for="price">Great Prices</label>
+                <br>
+                <input type="checkbox" id="facility" name="plusses" value="facility">
+                <label for="facility">Clean Facility</label>
+            </div>
+            <div class="preference">
+                <label for="comments">Any additional comments or suggestions?</label>
+                <br>
+                <textarea id="comments" name="comments" placeholder="Your comments goes here..." cols="50" rows="5">
+                </textarea>
+            </div>
+            <div class="preference">
+                <button type="submit" id="submit">Submit</button>
+            </div>
         </form>
     </body>
 </html>

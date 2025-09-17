@@ -4,3 +4,9 @@ body {
 #title {
     color:rgb(60, 68, 76)
 }
+.preference {
+    display: flex-box;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0.75rem;
+}
