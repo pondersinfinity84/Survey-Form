@@ -18,12 +18,18 @@
             <label for="number">Please enter your age:</label>
             <input type="number" id="number" name="age" min="5" max="120" placeholder="Age">
             <br>
-            <label for="dropdown">How likely are you to recommend our services and products?:</label> 
+            <label for="dropdown">How likely are you to recommend?:</label> 
             <select id="dropdown" name="recommend">
                 <option value="" disabled selected>Select an option</option>
                 <option value="definitely">Definitely</option>
                 <option value="definitely-not">Definitely Not</option>
             </select>
+            <br>
+            <p>Was this your first visit with us?</p>
+            <label for="yes">Yes</label>
+            <input type="radio" id="yes" name="first-visit" value="yes">
+            <label for="no">No</label>
+            <input type="radio" id="no" name="first-visit" value="no">
         </form>
     </body>
 </html>
